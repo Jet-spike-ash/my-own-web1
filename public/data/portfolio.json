@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "title": "如果樱花常开 如果故人常在",
+    "type": "video",
+    "description": "记忆中的远方，有樱花盛开，三月的风会问候四月的海。（AI 制作片段）",
+    "cover": "https://images.unsplash.com/photo-1522383225653-ed111181a951?w=800",
+    "videoUrl": "https://www.bilibili.com/video/BV1UWY4z4Eer/?spm_id_from=333.1387.0.0",
+    "date": "2025-08-18",
+    "tags": ["樱花", "治愈", "秒速五厘米", "剧情"]
+  },
+  {
+    "id": "2",
+    "title": "以动为光，破界成王",
+    "type": "video",
+    "description": "尝试做这种 AIGC 的视频，故事性不好多多包涵。",
+    "cover": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800",
+    "videoUrl": "https://www.bilibili.com/video/BV1cWh4z6ETV/?spm_id_from=333.1387.0.0",
+    "date": "2025-08-02",
+    "tags": ["生活记录", "AIGC"]
+  },
+  {
+    "id": "3",
+    "title": "验证码",
+    "type": "video",
+    "description": "创意短片。",
+    "cover": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800",
+    "videoUrl": "https://www.bilibili.com/video/BV153bpzLEmB/?spm_id_from=333.1387.0.0",
+    "date": "2025-07",
+    "tags": ["短片"]
+  },
+  {
+    "id": "4",
+    "title": "Lets Race!!!【AIGC小白】赛车 AI 视频剪辑",
+    "type": "video",
+    "description": "赛车主题的 AI 视频剪辑实践。",
+    "cover": "https://images.unsplash.com/photo-1541443131876-44b03de101c5?w=800",
+    "videoUrl": "https://www.bilibili.com/video/BV1cbuBznEiY/?spm_id_from=333.1387.0.0",
+    "date": "2025-07-14",
+    "tags": ["AI实践教程", "赛车"]
+  },
+  {
+    "id": "5",
+    "title": "樱花树下的少女",
+    "type": "image",
+    "description": "樱花树下的少女",
+    "cover": "/photos/yh1.jpg",
+    "images": [
+      "/photos/yh1.jpg",
+      "/photos/yh2.jpg",
+      "/photos/yh3.png"
+    ],
+    "date": "2025-02-18",
+    "tags": ["樱花", "AI图片"]
+  },
+  {
+    "id": "6",
+    "title": "海报作品集",
+    "type": "image",
+    "description": "海报作品集",
+    "cover": "/photos/zuopin2.png",
+    "images": [
+      "/photos/zuopin1.png",
+      "/photos/zuopin2.png",
+      "/photos/zuopin3.png",
+      "/photos/zuopin4.png",
+      "/photos/zuopin5.png",
+      "/photos/zuopin6.png"
+    ],
+    "date": "2025-02-18",
+    "tags": ["海报", "AI图片"]
+  },
+  {
+    "id": "7",
+    "title": "红豆",
+    "type": "image",
+    "description": "红豆",
+    "cover": "/photos/hongdou1.png",
+    "images": [
+      "/photos/hongdou1.png",
+      "/photos/hongdou2.png",
+      "/photos/hongdou3.png",
+      "/photos/hongdou4.png",
+      "/photos/hongdou5.png",
+      "/photos/hongdou6.png",
+      "/photos/hongdou7.png",
+      "/photos/hongdou8.png"
+    ],
+    "date": "2025-02-18",
+    "tags": ["红豆", "AI图片"]
+  }
+]

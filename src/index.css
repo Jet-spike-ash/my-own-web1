@@ -1,0 +1,71 @@
+:root {
+  --bg: #0f0f0f;
+  --bg-card: #1a1a1a;
+  --bg-card-hover: #242424;
+  --text: #e8e6e3;
+  --text-muted: #9ca3af;
+  --accent: #c9a227;
+  --accent-soft: rgba(201, 162, 39, 0.15);
+  --border: #2d2d2d;
+  --radius: 12px;
+  --font-serif: 'Noto Serif SC', 'ZCOOL XiaoWei', serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-serif);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: #e0c04a;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.page-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.content-loading,
+.content-error {
+  color: var(--text-muted);
+  padding: 1.5rem 0;
+}
+.content-error { color: #e53e3e; }
+
+@media (max-width: 640px) {
+  .container { padding: 0 1rem; }
+  .page-title { font-size: 1.5rem; }
+}
